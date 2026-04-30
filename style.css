@@ -1,0 +1,130 @@
+/* ===== Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+  color: #e5e7eb;
+}
+
+/* ===== Container (Glass Effect) ===== */
+#todo-container {
+  width: 90%;
+  max-width: 420px;
+  padding: 24px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Header ===== */
+#header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* ===== Input ===== */
+#todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+#input-box {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+#input-box::placeholder {
+  color: #9ca3af;
+}
+
+#input-box:focus {
+  outline: 1px solid #60a5fa;
+}
+
+/* ===== Button ===== */
+#input-button {
+  padding: 10px 14px;
+  background: #60a5fa;
+  color: #0f172a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#input-button:hover {
+  background: #3b82f6;
+}
+
+/* ===== List ===== */
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+
+  background: rgba(255,255,255,0.05);
+}
+
+/* ===== Completed ===== */
+.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* ===== Buttons ===== */
+.edit-btn,
+.delete-btn {
+  font-size: 12px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  color: #93c5fd;
+}
+
+.delete-btn {
+  color: #f87171;
+}
+
+/* ===== Counter ===== */
+.counter-container {
+  margin-top: 12px;
+  font-size: 12px;
+  text-align: center;
+  color: #9ca3af;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 500px) {
+  #todo-form {
+    flex-direction: column;
+  }
+
+  #input-button {
+    width: 100%;
+  }
+}
